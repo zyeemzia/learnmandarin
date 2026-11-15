@@ -351,6 +351,7 @@ td .sub, th .sub { font-size: .85em; }
 [data-motif="fr"] .badge, [data-motif="zh"] .badge { box-shadow: inset 0 0 0 1.2mm var(--uc), inset 0 0 0 1.6mm rgba(255, 255, 255, .85); }
 [data-motif="bn"] .cover-art .ac { color: #f42a41; }
 [data-motif="fr"] .cover-art .ac { color: #ef4135; } [data-motif="fr"] .cover-art .ac2 { color: #8fb0ff; }
+.ln-gloss { font-size: 8.5pt; color: #4b635d; margin: -0.6mm 0 1.2mm; }
 
 /* course theme: Learn Mandarin */
 :root { --primary: #b3261e; --ink: #2a1512; --ink-2: #6b504b; --ink-3: #9a807b; --line: #e6d6d0; --tint: #f1e8e4; --cover: #6a120d; --f-tg: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; --f-en: "Figtree", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif, "Segoe UI", system-ui, sans-serif; --tg-k: .92; --tg-lh: 1.45;

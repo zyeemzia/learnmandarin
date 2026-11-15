@@ -922,6 +922,7 @@ html[data-gloss="bn"] .gl-sep { display: none; }
 .glbar button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 @media print { .glbar { display: none; } }
 .lesson-gloss { margin: 6px 0 10px; }
+.p-gloss { margin: -2px 0 10px; font-size: .9rem; color: var(--ink-2); }
 
 /* ---------- course theme: Learn Mandarin ---------- */
 :root { --paper: #f8f4f2; --surface-2: #f1e8e4; --ink: #2a1512; --ink-2: #6b504b; --ink-3: #9a807b; --line: #e6d6d0; --primary: #b3261e; --primary-print: #b3261e; --c-teal: #b3261e; --cover: #6a120d;
