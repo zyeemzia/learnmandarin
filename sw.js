@@ -1,7 +1,7 @@
 /* Offline cache for Learn Mandarin. Copyright © ZyeemZia
    Pages and files open instantly from the cache and are refreshed in the background.
    VERSION is stamped by the build; a new version clears the old cache. */
-const VERSION = 'e7f028dd94';
+const VERSION = '4ef4ded7f9';
 const CACHE = 'learnmandarin-' + VERSION;
 const CORE = ['./', 'index.html', 'app.css', 'fonts.css', 'data.bundle.js', 'core.js', 'art.js', 'app.js', 'favicon.svg', 'book.html', 'book.css', 'book.js'];
 
